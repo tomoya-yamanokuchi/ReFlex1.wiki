@@ -1,4 +1,8 @@
-|header1|header2|header3|
-|:--|--:|:--:|
-|align left|align right|align center|
-|a|b|c|
+| Left align | Right align | 
+|:-----------|------------:|
+| This | This |
+| column | column | 
+| will | will |
+| be | be | 
+| left | right |
+| aligned | aligned | 
