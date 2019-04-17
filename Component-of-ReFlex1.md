@@ -1,4 +1,4 @@
-| Construction | detail | 
+| item | detail | 
 |:-----------:|:------------|
 | Number of fingers | 3 | 
 | Degrees of freedom | 3 x bending and 2 x rotation |
