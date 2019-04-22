@@ -3,10 +3,11 @@ Ubuntu 16.04 LTS
 
 # Download the ROS package
 ```
-<font color="If you don't have git installed "></font>
+% If you don't have git installed
 $ sudo apt install git git-core
 
-% 
+% add your user to the dialout group
+$ sudo adduser <your_username> dialout
 
 $ cd ~/catkin_ws/src/
 $ git clone https://github.com/RightHandRobotics/reflex-ros-pkg.git -b reflex-1-api
