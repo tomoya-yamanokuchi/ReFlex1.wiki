@@ -3,7 +3,7 @@ Ubuntu 16.04 LTS
 
 # Download the ROS package
 ```
-% If you don't have git installed
+# If you don't have git installed
 $ sudo apt install git git-core
 
 % add your user to the dialout group
