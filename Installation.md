@@ -9,7 +9,7 @@ $ sudo apt install git git-core
 # add your user to the dialout group
 $ sudo adduser <your_username> dialout
 
-<font color="Blue"># Clone the RightHand Robotics code</font>
+# Clone the RightHand Robotics code
 $ cd ~/catkin_ws/src/
 $ git clone https://github.com/RightHandRobotics/reflex-ros-pkg.git -b reflex-1-api
 $ git clone https://github.com/RightHandRobotics/dynamixel_motor
