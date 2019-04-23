@@ -1,10 +1,17 @@
 # Environment
 Ubuntu 16.04 LTS
 
+# Preparation
+If you don't have git installed then install it  
+```
+sudo apt install git git-core
+```
+If your 
+
 # Download the ROS package
 ```
-# If you don't have git installed
-$ sudo apt install git git-core
+# 
+$ 
 
 # add your user to the dialout group
 $ sudo adduser <your_username> dialout
